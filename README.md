@@ -1,5 +1,7 @@
 # Disproof of Chino's Conjecture 1 (2012) on Sequential Likelihood Ratio Tests for Asymmetric MDS
 
+[![unsolved-science PR #4877](https://img.shields.io/badge/unsolved--science-PR%20%234877-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4877)
+
 This repository contains a complete, self-contained mathematical disproof and machine-checked Lean 4 formalization resolving **Problem 1, Conjecture 1** (and the associated ancillarity question for $G^2\sb {QS}$) from:
 
 > Naohito Chino (2012), *"A Brief Survey of Asymmetric MDS and Some Open Problems"*, **Behaviormetrika**, Vol. 39, No. 1, pp. 127–165 (Section 4, Problem 1, Conjecture 1, p. 149).
