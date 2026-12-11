@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4877](https://img.shields.io/badge/unsolved--science-PR%20%234877-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4877)
 [![Verify Lean 4](https://github.com/sntntHb/chino-conjecture1-disproof-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/chino-conjecture1-disproof-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075986.svg)](https://doi.org/10.5281/zenodo.25075986)
 
 This repository contains a complete, self-contained mathematical disproof and machine-checked Lean 4 formalization resolving **Problem 1, Conjecture 1** (and the associated ancillarity question for $G^2\sb {QS}$) from:
 
