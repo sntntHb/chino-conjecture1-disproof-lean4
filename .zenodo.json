@@ -1,0 +1,16 @@
+{
+  "title": "Disproof of Chino's Conjecture 1 (2012) on Sequential Likelihood Ratio Tests for Asymmetric MDS",
+  "description": "Standalone Init-only Lean 4 formalization universally disproving Chino (2012) Problem 1 Conjecture 1 and ancillarity of G^2_QS (Behaviormetrika 39(1), p. 149 / FORM-20165)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
